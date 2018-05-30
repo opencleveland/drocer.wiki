@@ -1,10 +1,10 @@
 # City Council Records 
 
 **Summary**
+
 A searchable Record of The City Council Records 
 
-[Presentation](https://docs.google.com/presentation/d/1bWo-yJD3pR07EaR75p-ksKdHUyiPcyAmGf3h7L9i4Ps/edit) by [Eamon Johnson](https://github.com/eamonjohnson) on it
-
+[Presentation](https://docs.google.com/presentation/d/1bWo-yJD3pR07EaR75p-ksKdHUyiPcyAmGf3h7L9i4Ps/edit) by [Eamon Johnson](https://github.com/eamonjohnson) 
 (A broader overview of the project is available at [https://opencleveland.org/projects/drocer](https://opencleveland.org/projects/drocer). 
 
 **Core Team**
@@ -13,13 +13,13 @@ _Who are the core team members, their roles, and contact information?_
 
 (Will Skora; [Eamon Johnson](/ep/profile/vfXoi1iZI16) ; Andrew Plumb-Larrick;  ; [Anastasia Diamond-Ortiz](/ep/profile/AFaNGOIEIWZ) )
 
-Can't make Wednesday meetings ? Keep up to date with information through [slack](https://opencle-slack.herokuapp.com), online chatroom. 
+Can't make Wednesday meetings ? Keep up to date with information through [slack](https://opencle-slack.herokuapp.com), an online chatroom. 
 
 **Primary Stakeholders**
 
 _Who are the primary stakeholders in this project? Who is invested in its success?_
 
-City of Cleveland City Council recorder; Cleveland Public Library and its Public Administration Library; City Council's Assistants;  City of Cleveland Archivists; 
+City of Cleveland City Council recorder; Cleveland Public Library and its Public Administration Library; City Council's Assistants;  City of Cleveland Archivists; Residents, community organizers who wish to find out about city meetings in a more efficient and timely manner. 
 
 **Primary User Stories**
 
@@ -49,7 +49,7 @@ _What are the  technical, financial, and human resources needed, i.e. ‘a Rails
 
 *   Data extraction will require developers to implement components in Python
 
-        *   text extractor
+    *   text extractor
     *   sectionizer
     *   hyphenation remover
     *   council member identifier
@@ -67,11 +67,7 @@ Identify a couple small use cases that we could use for an initial prototype tha
 
 **Potential Blockers**
 
-_What are the possible problems, issues, and blockers, i.e. “The city data portal does not have the data we will need”_
-
-TODO:
-
-When will city council move to legistar? 
+_What are the possible problems, issues, and blockers, i.e. “?
 
 **References**
 
@@ -93,7 +89,7 @@ A good way to get in touch with them is through: [](https://groups.google.com/fo
 
 This data is then collected daily using the [Open Civic Data](http://opencivicdata.org/about/) standard and platform
 
-[](http://www.akomantoso.org/)http://www.akomantoso.org/
+[http://www.akomantoso.org/](http://www.akomantoso.org/)
 
 
 **Other: **
