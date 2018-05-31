@@ -1,11 +1,12 @@
 # City Council Records 
 
 **Summary**
-
-A searchable Record of The City Council Records 
+Immediate Goal: create a searchable Record of The City Council Records 
 
 [Presentation](https://docs.google.com/presentation/d/1bWo-yJD3pR07EaR75p-ksKdHUyiPcyAmGf3h7L9i4Ps/edit) by [Eamon Johnson](https://github.com/eamonjohnson) 
-(A broader overview of the project is available at [https://opencleveland.org/projects/drocer](https://opencleveland.org/projects/drocer). 
+(A broader overview of the project is available at [https://opencleveland.org/projects/drocer](https://opencleveland.org/projects/drocer).
+
+ This document is additional institutional knowledge that we've acquired in the proces.
 
 **Core Team**
 
@@ -93,9 +94,10 @@ This data is then collected daily using the [Open Civic Data](http://opencivicda
 [http://www.akomantoso.org/](http://www.akomantoso.org/)
 
 
-**Other: **
+**Other:**
 
-councilmatic.org  - project done in a few cities 
+[councilmatic.org](https://councilmatic.org) - Project done in several other cities that uses the legistar (a vendor of city legislation) that takes legislation and meeting notes in legistar and publishes it in 
+in Philly, Los Angeles, NYC, and Chicago. 
 
 
 [](https://github.com/datamade/parserator)https://github.com/datamade/parserator[  ](https://github.com/datamade/parserator)
@@ -103,10 +105,10 @@ councilmatic.org  - project done in a few cities
 *   this trains to parse data, over time; 
 
 **Formatting:**
+Describing the format, layout of the City Record 
+https://github.com/opencleveland/drocer/blob/master/city-record-contents-formatting.md
 
-(see https://github.com/opencleveland/drocer/blob/master/city-record-contents-formatting.md
-
-**REALLY VALUABLE** [Comments from Cleveland Public Administration Librarians on searching The City Record](/Li35WyhEFAF)
+**REALLY VALUABLE** [Comments from Cleveland Public Administration Librarians on searching The City Record](https://github.com/opencleveland/drocer/wiki/Comments-from-CPL's-Public-Administration-Librarians-on-searching-the-City-Record)
 
 (developed by NYCBETA's efforts - [](https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit)https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit[ ](https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit)
 
