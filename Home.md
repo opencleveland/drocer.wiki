@@ -102,11 +102,11 @@ councilmatic.org  - project done in a few cities
 
 *   this trains to parse data, over time; 
 
-**Formatting: **
+**Formatting:**
 
 (see https://github.com/opencleveland/drocer/blob/master/city-record-contents-formatting.md
 
-**REALLY VALUABLE** [Comments from Cleveland Public Administration Librarians on searching City Record](/Li35WyhEFAF)
+**REALLY VALUABLE** [Comments from Cleveland Public Administration Librarians on searching The City Record](/Li35WyhEFAF)
 
 (developed by NYCBETA's efforts - [](https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit)https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit[ ](https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit)
 
