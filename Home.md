@@ -77,13 +77,14 @@ Similar projects and resources:
 
 [](https://talk.beta.nyc/c/working-groups/city-record-online)[https://talk.beta.nyc/c/working-groups/city-record-online](https://talk.beta.nyc/c/working-groups/city-record-online)
 
-**Schema: **
+Bill Hunt's [very insightful experience](https://medium.com/@krues8dr/what-i-wish-i-had-known-about-decoding-the-law-e659ffd93c61) on spending 3 years working on the State Decoded, a scraper of State Laws. 
 
-One possible schema to use is developed by Open Civic Data  - [](http://docs.opencivicdata.org/en/latest/data/bill.html)http://docs.opencivicdata.org/en/latest/data/bill.html
+**Schema:**
 
-However, the project lost most of its funding and momentum when Sunlight withdrew
+aka: How do we structure the raw data from the PDFs so we can build ? 
 
-It's still being supported but it's 
+Open Civic Data has developed a [schema](http://docs.opencivicdata.org/en/latest/data/bill.html) but the project lost most of its funding and momentum when Sunlight withdrew in 2014ish. 
+The project is still being supported.
 
 A good way to get in touch with them is through: [](https://groups.google.com/forum/#)https://groups.google.com/forum/#!forum/open-civic-data
 
