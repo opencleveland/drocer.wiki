@@ -20,11 +20,12 @@ Can't make Wednesday meetings ? Keep up to date with information through [slack]
 
 _Who are the primary stakeholders in this project? Who is invested in its success?_
 
-City of Cleveland City Council recorder; 
-Cleveland Public Library and [its Public Administration Library](https://cpl.org/locations/public-administration-library/) which houses all of the historical documents, ephemera that the City of Cleveland including Cleveland City Council, including old copies of the City Record.  
-City Council's Assistants; 
-City of Cleveland Archivists; 
-Residents, community organizers who wish to find out about city meetings in a more efficient and timely manner. 
+* City of Cleveland City Council Clerk; 
+* City of Cleveland Law Office (they often get public inquiries of how to obtain historical City of Cleveland laws - to quantify)
+* Cleveland Public Library and [its Public Administration Library](https://cpl.org/locations/public-administration-library/) which houses all of the historical documents, ephemera that the City of Cleveland including Cleveland City Council, including old copies of the City Record.  
+* City Council's Assistants; 
+* City of Cleveland Archivists; 
+* Residents, community organizers who wish to find out about city meetings in a more efficient and timely manner. 
 
 **Primary User Stories**
 
