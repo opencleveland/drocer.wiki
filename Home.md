@@ -129,12 +129,9 @@ For microfilms:
 
 3RD floor - public library (main building)
 
-about 1-2 reel of microfilm for each year; about 1 hour to scan each reel (automated); software used @CPL (3rd floor) can output in TIFF/ TIFF LZW/ pdf / pdf grayscale/ JPEG with varying levels of compression; for reference: JPG images from June-Dec. 1995 total 5GB; raw) (will skora has these files) 
+CPL has about 1-2 reel of microfilm for each year; about 1 hour to scan each reel (automated); software used @CPL (3rd floor) can output in TIFF/ TIFF LZW/ pdf / pdf grayscale/ JPEG with varying levels of compression; for reference: JPG images from June-Dec. 1995 total 5GB; raw) (will skora has these files) 
 
 ======
 
-2016.07.27
-
-so, parsing the text according to a couple types of schemas/methods/classifications based on what designation 
 
 [](http://www.cleveland.com/cityhall/index.ssf/2014/06/is_cleveland_city_council_wise.html)http://www.cleveland.com/cityhall/index.ssf/2014/06/is_cleveland_city_council_wise.html
