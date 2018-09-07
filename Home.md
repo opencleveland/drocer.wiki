@@ -6,7 +6,7 @@ Immediate Goal: create a searchable Record of The City Council Records
 [Presentation](https://docs.google.com/presentation/d/1bWo-yJD3pR07EaR75p-ksKdHUyiPcyAmGf3h7L9i4Ps/edit) by [Eamon Johnson](https://github.com/eamonjohnson) 
 (A broader overview of the project is available at [https://opencleveland.org/projects/drocer](https://opencleveland.org/projects/drocer).
 
- This document is additional institutional knowledge that we've acquired in the proces.
+ This document is additional institutional knowledge that we've acquired in the process.
 
 **Core Team**
 
