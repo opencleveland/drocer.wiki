@@ -1,7 +1,10 @@
 # City Council Records 
 
 **Summary**
+
+Goals: 
 Immediate Goal: create a searchable Record of The City Council Records 
+
 
 [Presentation](https://docs.google.com/presentation/d/1bWo-yJD3pR07EaR75p-ksKdHUyiPcyAmGf3h7L9i4Ps/edit) by [Eamon Johnson](https://github.com/eamonjohnson) 
 (A broader overview of the project is available at [https://opencleveland.org/projects/drocer](https://opencleveland.org/projects/drocer).
@@ -35,7 +38,7 @@ City employees trying to find when a piece of legislation was passed (E.G.  Tony
 
 Journalists: (from NIck Castele, WCPN) "And I don't need it super often, but every couple weeks when I do a city council story I'll try to read through City Record stuff. And mostly what I'm interested in is following legislation, searching by keyword or ordinance number When it was introduced, who voted on it, what's the language, that kind of thing."
 
-(possible ones: concerned residents, stakeholders interested in what legislation is happening in their neighborhoods; historians, academics; 
+Additional stakeholders: concerned residents, stakeholders interested in what legislation is happening in their neighborhoods; historians, academics; 
 
 **Goals and Outcomes**
 
@@ -45,9 +48,12 @@ Upcoming, long-term Goals:
 *   Structured data extraction for dates, people, parcels, locations, roles/committees , and legislation described in semi-structured / unstructured text of council records
 *    scheduled refresh component to fetch latest record from city council site and initiate extraction
 *   Browse interface for structured data
-*   Search interface of full text search, linked to structured dat
+*   Search interface of full text search, linked to structured data
 * Search filters like some filters including date, Councilman, and parcel number and a web interface
 
+Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and our work. 
+
+(Cleveland City Council finally implemented their own searchable [City Council Legislation system](https://cityofcleveland.legistar.com/Legislation.aspx), but it only searches from 2010-present even though it does say it searches from 2003 to present).
 
 **Resources Needed / How You Can Help**
 
@@ -76,7 +82,6 @@ Identify a couple small use cases that we could use for an initial prototype tha
 _What are the possible problems, issues, and blockers, i.e. “?
 
 **References**
-
 _Any references, data sources, articles, additional documents, etc._
 
 Similar projects and resources:  
@@ -89,8 +94,7 @@ Bill Hunt's [very insightful experience](https://medium.com/@krues8dr/what-i-wis
 
 aka: How do we structure the raw data from the PDFs so we can build ? 
 
-Open Civic Data has developed a [schema](http://docs.opencivicdata.org/en/latest/data/bill.html) but the project lost most of its funding and momentum when Sunlight withdrew in 2014ish. 
-The project is still being supported.
+Open Civic Data has developed a [schema](http://docs.opencivicdata.org/en/latest/data/bill.html) but the project lost most of its funding and momentum when Sunlight withdrew in 2014ish. The project is still being supported.
 
 A good way to get in touch with them is through: [](https://groups.google.com/forum/#)https://groups.google.com/forum/#!forum/open-civic-data
 
@@ -104,16 +108,16 @@ This data is then collected daily using the [Open Civic Data](http://opencivicda
 [councilmatic.org](https://councilmatic.org) - Project done in several other cities that uses the legistar (a vendor of city legislation) that takes legislation and meeting notes in legistar and publishes it in 
 in Philly, Los Angeles, NYC, and Chicago. 
 
-
-[](https://github.com/datamade/parserator)https://github.com/datamade/parserator[  ](https://github.com/datamade/parserator)
-
-*   this trains to parse data, over time; 
+[Parserator](https://github.com/datamade/parserator) - tool to parse names and addresses out of text.
 
 **Formatting:**
-Describing the format, layout of the City Record 
-https://github.com/opencleveland/drocer/blob/master/city-record-contents-formatting.md
 
-**REALLY VALUABLE** [Comments from Cleveland Public Administration Librarians on searching The City Record](https://github.com/opencleveland/drocer/wiki/Comments-from-CPL's-Public-Administration-Librarians-on-searching-the-City-Record)
+[Describing the format, layout of the City Record](https://github.com/opencleveland/drocer/blob/master/city-record-contents-formatting.md) 
+
+[Comments from Cleveland Public Administration Librarians on searching The City Record](https://github.com/opencleveland/drocer/wiki/Comments-from-CPL's-Public-Administration-Librarians-on-searching-the-City-Record) **REALLY VALUABLE** 
+
+https://github.com/opencivicdata/scrapers-us-municipal
+
 
 (developed by NYCBETA's efforts - [](https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit)https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit[ ](https://docs.google.com/document/d/1USFMTHfrmBzDvNW08b2f6osyl9I375d7h47uGcvxXjY/edit)
 
