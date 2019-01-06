@@ -53,6 +53,8 @@ Upcoming, long-term Goals:
 
 Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and our work. 
 
+Prioritizing whether to create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland for the present-day; or 
+
 (Cleveland City Council finally implemented their own searchable [City Council Legislation system](https://cityofcleveland.legistar.com/Legislation.aspx), but it only searches from 2010-present even though it does say it searches from 2003 to present).
 
 **Resources Needed / How You Can Help**
