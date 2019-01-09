@@ -126,17 +126,18 @@ https://github.com/opencivicdata/scrapers-us-municipal
 
 ===============================
 
-(Additional info that I'm coming across, all my interpretation, correct them if you ): 
+Terminology:
 
 Ordinances: 
 
-Resolutions: they do not have any legal binding, 
+Resolutions: they do not have any legal binding, they are not laws. They're used to express the opinions of Council members.
 
-They are not laws. They're used to express the opinions of Council members and 
+
+Index: In previous years (cite which), the City Record would have a yearly index, a separate bound file that contained the page number and subject of a particular topic; extremely useful for cross-referencing and search past years' city records. 
 
 ======
 
-For microfilms: 
+For microfilms; pre 1995 legislation:
 
 3RD floor - public library (main building)
 
