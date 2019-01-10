@@ -51,11 +51,18 @@ Upcoming, long-term Goals:
 *   Search interface of full text search, linked to structured data
 * Search filters like some filters including date, Councilman, and parcel number and a web interface
 
-Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and our work. 
-
-Prioritizing whether to create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland for the present-day; or 
+2019 goals: 
 
 (Cleveland City Council finally implemented their own searchable [City Council Legislation system](https://cityofcleveland.legistar.com/Legislation.aspx), but it only searches from 2010-present even though it does say it searches from 2003 to present).
+
+Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and the drocer web-app. 
+
+Prioritize whether to:
+create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland for present-day data scraped from Councilmatic; (need to ensure that Cleveland's legistar data would be ok/formatted for 
+continue building drocer-webapp for the PDFs that are still being made. 
+
+
+
 
 **Resources Needed / How You Can Help**
 
