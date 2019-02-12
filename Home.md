@@ -51,17 +51,31 @@ Upcoming, long-term Goals:
 *   Search interface of full text search, linked to structured data
 * Search filters like some filters including date, Councilman, and parcel number and a web interface
 
-2019 goals: 
+**2019 goals:**
 
-(Cleveland City Council finally implemented their own searchable [City Council Legislation system](https://cityofcleveland.legistar.com/Legislation.aspx), but it only searches from 2010-present even though it does say it searches from 2003 to present).
+(Cleveland City Council finally implemented their own searchable digital [City Council Legislation management system](https://cityofcleveland.legistar.com/Legislation.aspx) but it only searches from 2010-present even though it does say it searches from 2003 to present).
 
 Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and the drocer web-app. 
 
-Prioritize whether to:
-create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland for present-day data scraped from Councilmatic; (need to ensure that Cleveland's legistar data would be ok/formatted for 
-continue building drocer-webapp for the PDFs that are still being made. 
+Determine priorities: 
+Do we want to focus on offering a second, more enhanced way of 
+
+create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland 
+that would scrape our [Legistar Instance](https://cityofcleveland.legistar.com/Legislation.aspx), the official place of Cleveland City Council Legislation. 
+
+Smaller pre-steps: determine the unique value (unique uses, features) of implementing councilmatic that can't be done within only using legislation legistar. 
+
+Unique Values, examples of using Councilmatic: 
+- Per councilperson profiles (https://chicago.councilmatic.org/person/burnett-jr-walter-7d4c78ba47aa/) 
+- Having a second, backed up source of Cleveland legislation (in case legistar would ever go down). 
 
 
+OR 
+continue building [drocer-webapp](https://github.com/opencleveland/drocer-webapp) for to load the weekly legislation (of PDFs) that are still being made. 
+
+OR 
+
+Take the pre-1996 legislation that we have on microfilm; scan it to digital TIF (determine what file quality, file naming schema, etc - ask CPL's Digitization team for some assistance); and then OCR (optical character recognition) so that they can become searchable); Prioritize by the yearly indexes. 
 
 
 **Resources Needed / How You Can Help**
