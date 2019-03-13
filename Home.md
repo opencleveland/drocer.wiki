@@ -57,10 +57,10 @@ Upcoming, long-term Goals:
 
 Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and the drocer web-app. 
 
-Determine priorities: 
-Do we want to focus on offering a second, more enhanced way of 
+## Determine priorities: 
 
-create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland 
+
+Create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland 
 that would scrape our [Legistar Instance](https://cityofcleveland.legistar.com/Legislation.aspx), the official place of Cleveland City Council Legislation. 
 
 Smaller pre-steps: determine the unique value (unique uses, features) of implementing councilmatic that can't be done within only using legislation legistar. 
