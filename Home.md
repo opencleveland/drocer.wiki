@@ -53,7 +53,7 @@ Upcoming, long-term Goals:
 
 **2019 goals:**
 
-(Cleveland City Council finally implemented their own searchable digital [City Council Legislation management system](https://cityofcleveland.legistar.com/Legislation.aspx) but it only searches from 2010-present even though it does say it searches from 2003 to present).
+(Cleveland City Council finally implemented their own searchable digital [City Council Legislation management system](https://cityofcleveland.legistar.com/Legislation.aspx) but it only searches from 2010-present even though it says it searches from 2003 to present).
 
 Decide in the long-term how to reconcile the data that is loaded in Council's Legistar and the drocer web-app. 
 
