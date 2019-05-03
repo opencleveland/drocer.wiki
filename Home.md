@@ -17,7 +17,7 @@ _Who are the core team members, their roles, and contact information?_
 
 (Will Skora; [Eamon Johnson](/ep/profile/vfXoi1iZI16) ; Andrew Plumb-Larrick;  ; [Anastasia Diamond-Ortiz](/ep/profile/AFaNGOIEIWZ) )
 
-Can't make Wednesday meetings ? Keep up to date with information through [slack](https://opencle-slack.herokuapp.com), an online chatroom. 
+Can't make it to Open Cleveland meetings ? Keep up to date with information through [slack](https://opencle-slack.herokuapp.com), an online chatroom. 
 
 **Primary Stakeholders**
 
@@ -59,23 +59,32 @@ Decide in the long-term how to reconcile the data that is loaded in Council's Le
 
 ## Determine priorities: 
 
+Whether to focus more attention on: 
 
-Create a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland 
+Creating a [Councilmatic instance](https://github.com/datamade/councilmatic-starter-template) here in Cleveland 
 that would scrape our [Legistar Instance](https://cityofcleveland.legistar.com/Legislation.aspx), the official place of Cleveland City Council Legislation. 
 
-Smaller pre-steps: determine the unique value (unique uses, features) of implementing councilmatic that can't be done within only using legislation legistar. 
+What's [councilmatic.org](https://councilmatic.org) - Project done in several other cities that uses the legistar (a vendor of city legislation) that takes legislation and meeting notes in legistar and publishes it in 
+in Philly, Los Angeles, NYC, and Chicago. 
+
+Smaller pre-steps: 
+1. determine the unique uses, features of implementing Councilmatic
+2. Review the Open Civic Data standard (see https://github.com/datamade/councilmatic-starter-template for some information on it); also read this piece by [Bill Hunt](https://medium.com/@krues8dr/what-i-wish-i-had-known-about-decoding-the-law-e659ffd93c61) and do some investigation here. 
+2. Ask the city to turn on the legistar API (Done - April 2019, they declined to; asked us what we wanted to do with it...) 
+3. Tell the city why we want them to turn it on 
 
 Unique Values, examples of using Councilmatic: 
 - Per councilperson profiles (https://chicago.councilmatic.org/person/burnett-jr-walter-7d4c78ba47aa/) 
-- Having a second, backed up source of Cleveland legislation (in case legistar would ever go down). 
+- Having a second, backed up source of Cleveland legislation (in case legistar would ever go down or the city would remove access to it).
 
 
 OR 
+
 continue building [drocer-webapp](https://github.com/opencleveland/drocer-webapp) for to load the weekly legislation (of PDFs) that are still being made. 
 
 OR 
 
-Take the pre-1996 legislation that we have on microfilm; scan it to digital TIF (determine what file quality, file naming schema, etc - ask CPL's Digitization team for some assistance); and then OCR (optical character recognition) so that they can become searchable); Prioritize by the yearly indexes. 
+Take the pre-1996 legislation that we have on microfilm; scan it to digital TIF (determine what file quality, file naming schema, etc - ask CPL's Digitization team for some assistance); and then OCR (optical character recognition) so that they can become searchable); First process the yearly indexes.  
 
 
 **Resources Needed / How You Can Help**
