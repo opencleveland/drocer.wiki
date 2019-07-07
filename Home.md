@@ -73,7 +73,7 @@ Smaller pre-steps:
 2. Ask the city to turn on the legistar API (Done - April 2019, they declined to; asked us what we wanted to do with it...) 
 3. Tell the city why we want them to turn it on 
 
-Unique Values, examples of using Councilmatic: 
+The value of using Councilmatic: 
 - Per councilperson profiles (https://chicago.councilmatic.org/person/burnett-jr-walter-7d4c78ba47aa/) 
 - Having a second, backed up source of Cleveland legislation (in case legistar would ever go down or the city would remove access to it).
 
@@ -84,8 +84,7 @@ continue building [drocer-webapp](https://github.com/opencleveland/drocer-webapp
 
 OR 
 
-Take the pre-1996 legislation that we have on microfilm; scan it to digital TIF (determine what file quality, file naming schema, etc - ask CPL's Digitization team for some assistance); and then OCR (optical character recognition) so that they can become searchable); First process the yearly indexes.  
-
+Take the pre-1996 legislation that we have on microfilm; scan it to digital TIF (determine what file quality, file naming schema, etc - ask CPL's Digitization team for some assistance); and then OCR (optical character recognition) so that they can become searchable); First process the yearly indexes and load it into the drocer-webapp  
 
 **Resources Needed / How You Can Help**
 
@@ -104,7 +103,7 @@ _What are the  technical, financial, and human resources needed, i.e. ‘a Rails
 *   Development of schema and gold standard for testing will require knowledge of data and subject matter (City Council Legislation, City Legal Code) 
 *   Simple tasks that anyone can tackle, regardless of technical skills; 
 
-        *      Read over several PDFs to find some common language/patterns; 
+    *      Read over several PDFs to find some common language/patterns; 
     *    Identify incorrect OCR/incorrect text extractions 
 
 Identify a couple small use cases that we could use for an initial prototype that we'd present to CPL, the clerk, to ensure that we're following use cases. 
