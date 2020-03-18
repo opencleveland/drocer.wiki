@@ -77,11 +77,6 @@ The value of using Councilmatic:
 - Per councilperson profiles (https://chicago.councilmatic.org/person/burnett-jr-walter-7d4c78ba47aa/) 
 - Having a second, backed up source of Cleveland legislation (in case legistar would ever go down or the city would remove access to it).
 
-
-OR 
-
-continue building [drocer-webapp](https://github.com/opencleveland/drocer-webapp) for to load the weekly legislation (of PDFs) that are still being made. 
-
 OR 
 
 Take the pre-1996 legislation that we have on microfilm; scan it to digital TIF (determine what file quality, file naming schema, etc - ask CPL's Digitization team for some assistance); and then OCR (optical character recognition) so that they can become searchable); First process the yearly indexes and load it into the drocer-webapp  
